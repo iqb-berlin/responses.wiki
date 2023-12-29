@@ -10,7 +10,7 @@ Das [IQB - Institut zur Qualitätsentwicklung im Bildungswesen](https://www.iqb.
 
 ## Zielgruppen
 
-* Wissenschaftler und Wissenschaftlerinnen, die den Entwicklungsprozess der Antwortdaten verstehen müssen, um geeignete Methoden und Modelle der Analyse anwenden zu können,
+* Wissenschaftler und Wissenschaftlerinnen, die die Entstehung und die Verarbeitung der Antwortdaten verstehen müssen, um geeignete Methoden und Modelle der Analyse anwenden zu können,
 * Programmiererinnen und Programmierer, die für die Entwicklung von Software verbindliche Vorgaben brauchen,
 * Mitarbeiterinnen und Mitarbeiter für die Feldarbeit bei Leistungstests, um Kosten und Zeitaufand schätzen zu können.
 
